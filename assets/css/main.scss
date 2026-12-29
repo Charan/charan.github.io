@@ -15,7 +15,7 @@ $header-font-family: $garamond;
 @import "minimal-mistakes"; // main partials
 
 /* Set Garamond for the top navigation bar */
-.greedy-nav .site-nav .page-link {
+.greedy-nav .site-nav .site-header .navbar-nav .nav-link .page-link {
   font-family: $garamond;
 
   a {
