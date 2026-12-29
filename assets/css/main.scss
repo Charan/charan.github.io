@@ -5,39 +5,39 @@
 @charset "utf-8";
 
 // Override font variables BEFORE importing Minimal Mistakes
-//$sans-serif: "EB Garamond", Garamond, Georgia, serif;
-$sans-serif: "Inter", "Helvetica Neue", Helvetica, sans-serif;
-$garamond: "EB Garamond", Garamond, Georgia, Arial, sans-serif, serif;
-$global-font-family: $sans-serif;
-$header-font-family: $sans-serif;
+//$garamond: "EB Garamond", Garamond, Georgia, serif;
+$sans-serif: "Inter", "Helvetica Neue", Helvetica, garamond;
+$garamond: "EB Garamond", Garamond, Georgia, Arial, garamond, serif;
+$global-font-family: $garamond;
+$header-font-family: $garamond;
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
 /* Set Garamond for the top navigation bar */
 .greedy-nav .site-nav .page-link {
-  font-family: $sans-serif;
+  font-family: $garamond;
   font-size: 16x;
   font-weight: bold;
 
   body, h1, h2, h3, h4, h5, h6, p, a,
   blockquote, pre, hr, dl, dd, li, ol, ul, figure {
-    font-family: $sans-serif;
+    font-family: $garamond;
   }
 
   .site-title {
-    font-family: $sans-serif;
+    font-family: $garamond;
   }
 }
 
 /* Custom Garamond font for the sidebar */
 .sidebar {
-  font-family: $sans-serif;
+  font-family: $garamond;
 
   body, h1, h2, h3, h4, h5, h6, p, a,
   blockquote, pre, hr, dl, dd, li, ol, ul, figure,
   .author__name,
   .author__urls-wrapper {
-    font-family: $sans-serif;
+    font-family: $garamond;
   }
 }
