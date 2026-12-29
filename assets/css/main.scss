@@ -12,21 +12,11 @@ $header-font-family: $garamond;
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
-html {
-  font-size: 18px; // Default is 16px on small screens, scaling up to 20px–22px on larger viewports
-
-  @include breakpoint($medium) {
-    font-size: 20px;
-  }
-
-  @include breakpoint($large) {
-    font-size: 22px;
-  }
-}
-
 /* Set Garamond for the top navigation bar */
-.greedy-nav {
+.greedy-nav .site-nav .page-link {
   font-family: $garamond;
+  font-size: 16x;
+  font-weight: bold;
 
   a {
     font-family: $garamond;
@@ -41,8 +31,7 @@ html {
 .sidebar {
   font-family: $garamond;
 
-  h2, h3, h4, h5, h6,
-  p, li,
+  h2, h3, h4, h5, h6, p, li,
   .author__name,
   .author__urls-wrapper {
     font-family: $garamond;
