@@ -115,10 +115,9 @@ analytics:
 
 # Site Author
 author:
-  name             : "Your Name"
-  avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "I am an **amazing** person."
-  location         : "Somewhere"
+  name             : "Charan Vinnakota"
+  avatar           : "/assets/images/charan.png"
+  bio              : "Building and securing systems"
   email            :
   # fediverse      : "@you@instance.social"  # used for fediverse:creator meta tag
   links:
@@ -127,13 +126,13 @@ author:
       url: "https://charan.github.io/"
     - label: "Twitter"
       icon: "fab fa-fw fa-square-x-twitter"
-      # url: "https://x.com/v_sricharan"
+      url: "https://x.com/v_sricharan"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url: "https://github.com/Charan"
+      url: "https://github.com/Charan"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
-      # url: ""https://www.linkedin.com/in/sricharan/
+      url: "https://www.linkedin.com/in/sricharan/"
 
 # Site Footer
 footer:
