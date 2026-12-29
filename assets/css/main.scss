@@ -6,9 +6,7 @@
 
 // Override font variables BEFORE importing Minimal Mistakes
 $garamond: "EB Garamond", Garamond, Georgia, serif;
-$serif      : Georgia, Times, serif;
-$sans-serif : "Inter", -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
-$monospace  : Monaco, Consolas, "Lucida Console", monospace;
+//$sans-serif : "Inter", -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
 
 $global-font-family: $garamond;
 $header-font-family: $garamond;
@@ -19,11 +17,8 @@ $header-font-family: $garamond;
 /* Set Garamond for the top navigation bar */
 .greedy-nav .site-nav .page-link {
   font-family: $garamond;
-  font-size: 16x;
-  font-weight: bold;
 
-  body, h1, h2, h3, h4, h5, h6, p, a,
-  blockquote, pre, hr, dl, dd, li, ol, ul, figure {
+  a {
     font-family: $garamond;
   }
 
@@ -36,8 +31,7 @@ $header-font-family: $garamond;
 .sidebar {
   font-family: $garamond;
 
-  body, h1, h2, h3, h4, h5, h6, p, a,
-  blockquote, pre, hr, dl, dd, li, ol, ul, figure,
+  h2, h3, h4, h5, h6, p,
   .author__name,
   .author__urls-wrapper {
     font-family: $garamond;
