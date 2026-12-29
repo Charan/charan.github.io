@@ -124,7 +124,7 @@ author:
     - label: "Website"
       icon: "fas fa-fw fa-link"
       url: "https://charan.github.io/"
-    - label: "Twitter"
+    - label: "X"
       icon: "fab fa-fw fa-square-x-twitter"
       url: "https://x.com/v_sricharan"
     - label: "GitHub"
@@ -137,7 +137,7 @@ author:
 # Site Footer
 footer:
   links:
-    #- label: "Twitter"
+    #- label: "X"
     #  icon: "fab fa-fw fa-square-x-twitter"
       # url:
       # rel: "me"  # optional: adds rel attribute (e.g. for IndieWeb web sign-in)
