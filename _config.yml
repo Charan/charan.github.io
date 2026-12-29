@@ -61,13 +61,13 @@ plugins:
 author:
   name   : "Charan Vinnakota"
   avatar : "/assets/images/charan.png"
-  bio    : "Building and security systems (Cisco Security | Nimble Storage |  HPE"
+  bio    : "Building and security systems"
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
       url: "https://charan.github.io/"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
+    - label: "X"
+      icon: "fab fa-fw fa-x-twitter"
       url: "https://x.com/v_sricharan"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
