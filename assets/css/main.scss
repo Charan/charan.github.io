@@ -37,3 +37,13 @@ $header-font-family: $garamond;
     font-family: $garamond;
   }
 }
+
+/* Hide the "Share on" heading */
+.page__share-title {
+  display: none;
+}
+
+/* Hide the network name text inside each button */
+.page__share .btn span {
+  display: none;
+}
