@@ -5,9 +5,11 @@
 @charset "utf-8";
 
 // Override font variables BEFORE importing Minimal Mistakes
-//$garamond: "EB Garamond", Garamond, Georgia, serif;
-$sans-serif: "Inter", "Helvetica Neue", Helvetica, garamond;
-$garamond: "EB Garamond", Garamond, Georgia, Arial, garamond, serif;
+$garamond: "EB Garamond", Garamond, Georgia, serif;
+$serif      : Georgia, Times, serif;
+$sans-serif : "Inter", -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+$monospace  : Monaco, Consolas, "Lucida Console", monospace;
+
 $global-font-family: $garamond;
 $header-font-family: $garamond;
 
